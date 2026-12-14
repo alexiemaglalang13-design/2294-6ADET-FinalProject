@@ -2,6 +2,7 @@ Final Project Title Proposal | WD 303 | December 14, 2026
 
 
 Members:
+
 Aquino, Abea Venice P. (Idea 1) - Role: Back-end developer
 
 Carbungco, Traina C. (Idea 3) - Role: Front-end developer
