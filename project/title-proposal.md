@@ -1,11 +1,13 @@
 Final Project Title Proposal | WD 303 | December 14, 2026
 
+
 Members:
 Aquino, Abea Venice P. (Idea 1) - Role: Back-end developer
 
 Carbungco, Traina C. (Idea 3) - Role: Front-end developer
 
 Maglalang, Alexie T. (Idea 2) - Role: Project Manager & UI/UX
+
 
 Idea 1: Klasefy: Class Schedule and Announcement Tracker
 - What it does: Organizes class schedules, assignment and project deadlines, upcoming academic events, and important class announcements in one application. It helps students stay informed about class activities, schedule changes, and academic responsibilities.
