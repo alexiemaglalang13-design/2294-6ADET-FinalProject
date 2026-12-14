@@ -27,3 +27,5 @@ Idea 3: What’s Cooking? - A Personal Digital Cookbook and Recipe Journal
 - Who it is for: Individuals who enjoy cooking, experimenting with recipes, and keeping a personal collection of their favorite dishes.
 - Main user action: Users add and manage their own recipes, browse or search their cookbook, mark favorite dishes, and document their cooking experiences through diary entries with photos and personal notes.
 - What it stores: Recipe records (recipe name, category, main photo, ingredients, instructions, preparation time, cooking time, and servings) and diary entries (recipe reference, date prepared, cooking photos, personal notes, and cooking experience).
+
+Our favorite is Idea 3 because it is more creative and personal allowing users to build their own digital cookbook while documenting their cooking experiences and favorite recipes.
